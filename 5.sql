@@ -10,4 +10,4 @@ join
 on 
 	Orders.ShipVia = Shippers.ShipperID
 where 
-	ShipCountry like "Germany" 
+	ShipCountry = "Germany"; 

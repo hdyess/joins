@@ -2,7 +2,10 @@ use
 	northwind; 
     
 select 
-	Orders.OrderID, Orders.OrderDate, Orders.ShipName, Orders.ShipAddress
+	Orders.OrderID, 
+    Orders.OrderDate, 
+    Orders.ShipName, 
+    Orders.ShipAddress
 from 
 	Orders
 join 
